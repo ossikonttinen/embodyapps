@@ -77,6 +77,24 @@
 </script>
 <link rel="canonical" href="https://embodyapps.fi/">
 <style>.store-link{display:inline-block;margin-top:6px;font-weight:600}</style>
+<style>
+  .start{margin-top:34px}
+  .start h2{font-size:20px;margin:0 0 12px}
+  .needs{display:flex;flex-wrap:wrap;gap:8px}
+  .needs button{font:500 15px/1 Figtree,system-ui,sans-serif;padding:10px 16px;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:var(--card);color:var(--ink)}
+  .needs button:hover{border-color:var(--accent)}
+  .needs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+  .picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:14px}
+  .picks:empty{display:none}
+  .pick{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line);
+    color:var(--ink);text-decoration:none}
+  .pick:hover{border-color:var(--accent)}
+  .pick img{width:44px;height:44px;border-radius:10px;flex:none}
+  .pick b{display:block;font-size:15px}
+  .pick span{display:block;font-size:14px;color:var(--muted);line-height:1.35;margin-top:3px}
+  .pick i{font-style:normal;font-size:12px;color:var(--accent);font-weight:600}
+</style>
 </head>
 <body>
 <!--
@@ -87,7 +105,7 @@
   - Englanninkielinen sivu on ensin (ENGLANTI), suomenkielinen
     sen jälkeen (SUOMI). Muuta molemmat, jos muutat sisältöä.
   - & kirjoitetaan muodossa &amp;
-  - Päivitys: raahaa koko embodyapps-kansio Netlifyyn.
+  - Päivitys: muutos GitHubiin (ossikonttinen/embodyapps), Cloudflare Pages julkaisee itse.
   ============================================================
 -->
 
@@ -107,6 +125,19 @@
     <!-- Testaajahaku: linkki omalle sivulle -->
     <a class="beta-strip" href="/testers/"><strong>Beta testers wanted</strong><span>Try upcoming apps on your iPhone before launch</span><i aria-hidden="true">→</i></a>
   </header>
+
+  <!-- Aloita tästä: data-apps = appien kansionimet välilyönnillä erotettuna -->
+  <section class="start" aria-labelledby="start-en">
+    <h2 id="start-en">Start here: what do you need?</h2>
+    <div class="needs" role="group">
+      <button type="button" data-apps="facilitimer timepace fairtimer" aria-pressed="false">I run groups</button>
+      <button type="button" data-apps="bodybreath fidget-time glimmers-triggers" aria-pressed="false">I want to calm down</button>
+      <button type="button" data-apps="daily-inquiry balance-of-life simple-hrv" aria-pressed="false">I want to know myself</button>
+      <button type="button" data-apps="friendist affirmation-of-life balance-of-life" aria-pressed="false">Life and relationships</button>
+      <button type="button" data-apps="colorlunch haptisynth shapeslide blindslide" aria-pressed="false">I want to play</button>
+    </div>
+    <div class="picks" aria-live="polite"></div>
+  </section>
 
   <!-- Apit: yksi <article> per appi -->
   <section id="apps">
@@ -307,6 +338,19 @@
     <!-- Testaajahaku: linkki omalle sivulle -->
     <a class="beta-strip" href="/testaajat/"><strong>Etsitään testaajia</strong><span>Kokeile tulevia appeja iPhonella ennen julkaisua</span><i aria-hidden="true">→</i></a>
   </header>
+
+  <!-- Aloita tästä: data-apps = appien kansionimet välilyönnillä erotettuna -->
+  <section class="start" aria-labelledby="start-fi">
+    <h2 id="start-fi">Aloita tästä: mitä tarvitset?</h2>
+    <div class="needs" role="group">
+      <button type="button" data-apps="facilitimer timepace fairtimer" aria-pressed="false">Vedän ryhmiä</button>
+      <button type="button" data-apps="bodybreath fidget-time glimmers-triggers" aria-pressed="false">Haluan rauhoittua</button>
+      <button type="button" data-apps="daily-inquiry balance-of-life simple-hrv" aria-pressed="false">Haluan tuntea itseni</button>
+      <button type="button" data-apps="friendist affirmation-of-life balance-of-life" aria-pressed="false">Elämä ja ihmissuhteet</button>
+      <button type="button" data-apps="colorlunch haptisynth shapeslide blindslide" aria-pressed="false">Haluan pelata</button>
+    </div>
+    <div class="picks" aria-live="polite"></div>
+  </section>
 
   <!-- Apit: yksi <article> per appi -->
   <section id="apit">
@@ -575,6 +619,37 @@ const SUBSCRIBE_URL = 'https://script.google.com/macros/s/AKfycbwDNhQvIeNaigZbrI
   window.addEventListener('hashchange', function(){ setTimeout(openFromHash, 0); });
   document.querySelectorAll('a[href="#privacy"],a[href="#tietosuoja"]').forEach(function(a){
     a.addEventListener('click', function(){ setTimeout(openFromHash, 0); });
+  });
+})();
+</script>
+<script>
+/* Aloita tästä: napin appien kortit näytetään napin alla. Hyötylauseet: BEN (en, fi). */
+(function(){
+  var BEN={"affirmation-of-life": ["Start the day with a kinder, steadier voice inside.", "Aloita päivä lempeämmällä ja vakaammalla sisäisellä äänellä."], "blindslide": ["Games anyone can play – also without seeing the screen.", "Pelejä, joita voi pelata kuka tahansa – myös näkemättä näyttöä."], "bodybreath": ["Calm down, recharge or fall asleep in a few minutes.", "Rauhoitu, virkisty tai nukahda muutamassa minuutissa."], "colorlunch": ["A few minutes of quick, colorful play that clears your head.", "Muutama minuutti nopeaa ja värikästä peliä, joka tyhjentää pään."], "daily-inquiry": ["Get to know yourself a little better every day, in a few quiet minutes.", "Opi tuntemaan itsesi vähän paremmin joka päivä, muutamassa hiljaisessa minuutissa."], "facilitimer": ["Keep your workshop on schedule without glancing at the clock.", "Pidä työpaja aikataulussa ilman kellon vilkuilua."], "fairtimer": ["Help every voice in the group get its fair share of time.", "Auta ryhmää jakamaan puheaika reilusti."], "fidget-time": ["Give restless hands something to do, and your mind a moment to settle.", "Anna levottomille käsille tekemistä ja mielelle hetki asettua."], "friendist": ["Stay in touch with the people who matter, before too much time slips by.", "Pidä yhteyttä tärkeisiin ihmisiin, ennen kuin aikaa ehtii kulua liikaa."], "glimmers-triggers": ["See what calms you and what wears you down.", "Näe, mikä sinua rauhoittaa ja mikä kuormittaa."], "haptisynth": ["Play music right away, no musical skills needed.", "Soita heti, ilman soittotaitoa."], "shapeslide": ["A short game that sharpens your focus and helps you unwind.", "Lyhyt peli, joka terävöittää keskittymistä ja auttaa irrottautumaan."], "simple-hrv": ["See how well your body is recovering, day by day.", "Näe, miten kehosi palautuu päivästä toiseen."], "timepace": ["Keep your workshop, training or talk on time.", "Pidä työpaja, koulutus tai esitys aikataulussa."], "balance-of-life": ["See how your life is really going, and which small steps take you further.", "Näe, miten elämäsi oikeasti menee ja mitkä pienet askeleet vievät eteenpäin."]};
+  document.querySelectorAll('.start').forEach(function(sec){
+    var main=sec.closest('main'), fi=main.id==='fi', picks=sec.querySelector('.picks');
+    var btns=sec.querySelectorAll('.needs button');
+    btns.forEach(function(b){
+      b.addEventListener('click',function(){
+        var on=b.getAttribute('aria-pressed')==='true';
+        btns.forEach(function(x){x.setAttribute('aria-pressed','false')});
+        picks.innerHTML='';
+        if(on) return;
+        b.setAttribute('aria-pressed','true');
+        b.dataset.apps.split(' ').forEach(function(id){
+          var head=main.querySelector('a.head[href$="/'+id+'/"]'); if(!head) return;
+          var card=head.closest('article'), soon=card.querySelector('.tag.soon');
+          var a=document.createElement('a'); a.className='pick'; a.href=(fi?'/fi/':'/')+id+'/';
+          var img=head.querySelector('img').cloneNode(); img.width=44; img.height=44;
+          var t=document.createElement('div');
+          var nm=document.createElement('b'); nm.textContent=head.querySelector('h3').textContent;
+          var p=document.createElement('span'); p.textContent=(BEN[id]||[])[fi?1:0]||card.querySelector('p').textContent;
+          t.appendChild(nm); t.appendChild(p);
+          if(soon){var s=document.createElement('i'); s.textContent=soon.textContent; t.appendChild(s);}
+          a.appendChild(img); a.appendChild(t); picks.appendChild(a);
+        });
+      });
+    });
   });
 })();
 </script>
