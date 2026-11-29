@@ -6,7 +6,6 @@ const TESTER_URL = 'https://script.google.com/macros/s/AKfycbwDNhQvIeNaigZbrI6ir
 /* TESTFLIGHT-LINKIT: liitä apin julkinen linkki lainausmerkkeihin, kun appi on testissä.
    Tyhjä = näytetään "Tulossa testiin". */
 const TESTFLIGHT = {
-  'Bodybreath': 'https://testflight.apple.com/join/sERBssgz',
   'Timepace': 'https://testflight.apple.com/join/TCusjgeE',
   'Blindslide': 'https://testflight.apple.com/join/Vb2TQ2KH',
   'Shapeslide': 'https://testflight.apple.com/join/Bf6YUgBZ'

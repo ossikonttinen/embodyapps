@@ -84,7 +84,7 @@
    "name": "Bodybreath",
    "appStoreId": "6834037485",
    "group": "hyvinvointi",
-   "released": false,
+   "released": true,
    "icon": "https://embodyapps.fi/icons/bodybreath.webp",
    "tagline": {
     "fi": "Hengitys ja kehoskannaus silmät kiinni",
