@@ -147,7 +147,7 @@
    "name": "Shapeslide",
    "appStoreId": "6834024238",
    "group": "pelit",
-   "released": false,
+   "released": true,
    "icon": "https://embodyapps.fi/icons/shapeslide.webp",
    "tagline": {
     "fi": "Reaktiopeli: välähdys, värinä tai ääni",
