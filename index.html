@@ -131,8 +131,8 @@
     <h2 id="start-en">Start here: what do you need?</h2>
     <div class="needs" role="group">
       <button type="button" data-apps="facilitimer timepace fairtimer" aria-pressed="false">I run groups</button>
-      <button type="button" data-apps="bodybreath fidget-time glimmers-triggers" aria-pressed="false">I want to calm down</button>
-      <button type="button" data-apps="daily-inquiry balance-of-life simple-hrv" aria-pressed="false">I want to know myself</button>
+      <button type="button" data-apps="bodybreath polyvagaltracker fidget-time glimmers-triggers" aria-pressed="false">I want to calm down</button>
+      <button type="button" data-apps="daily-inquiry polyvagaltracker balance-of-life simple-hrv" aria-pressed="false">I want to know myself</button>
       <button type="button" data-apps="friendist affirmation-of-life balance-of-life" aria-pressed="false">Life and relationships</button>
       <button type="button" data-apps="colorlunch haptisynth shapeslide blindslide" aria-pressed="false">I want to play</button>
     </div>
@@ -178,6 +178,11 @@
         <div class="row"><a class="head" href="/glimmers-triggers/"><img class="icon" src="icons/glimmers-triggers.webp" alt="" width="56" height="56"><h3>Glimmers &amp; Triggers</h3></a><span class="tag">App Store</span></div>
         <p>Two buttons: a glimmer when you relax, a trigger when you tense up. Over the days you see what calms you and what keeps coming back.</p>
         <a class="store-link" href="https://apps.apple.com/app/id6836828967">Download on the App Store →</a>
+      </article>
+      <article class="app">
+        <div class="row"><a class="head" href="/polyvagaltracker/"><img class="icon" src="icons/polyvagaltracker.webp" alt="" width="56" height="56"><h3>Polyvagal Tracker</h3></a><span class="tag">App Store</span></div>
+        <p>Map how safe and how activated you feel, see your state on the map and get exercises that fit it.</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6841164231">Download on the App Store →</a>
       </article>
       <article class="app">
         <div class="row"><a class="head" href="/daily-inquiry/"><img class="icon" src="icons/daily-inquiry.webp" alt="" width="56" height="56"><h3>Daily Inquiry</h3></a><span class="tag">App Store</span></div>
@@ -328,8 +333,8 @@
     <h2 id="start-fi">Aloita tästä: mitä tarvitset?</h2>
     <div class="needs" role="group">
       <button type="button" data-apps="facilitimer timepace fairtimer" aria-pressed="false">Vedän ryhmiä</button>
-      <button type="button" data-apps="bodybreath fidget-time glimmers-triggers" aria-pressed="false">Haluan rauhoittua</button>
-      <button type="button" data-apps="daily-inquiry balance-of-life simple-hrv" aria-pressed="false">Haluan tuntea itseni</button>
+      <button type="button" data-apps="bodybreath polyvagaltracker fidget-time glimmers-triggers" aria-pressed="false">Haluan rauhoittua</button>
+      <button type="button" data-apps="daily-inquiry polyvagaltracker balance-of-life simple-hrv" aria-pressed="false">Haluan tuntea itseni</button>
       <button type="button" data-apps="friendist affirmation-of-life balance-of-life" aria-pressed="false">Elämä ja ihmissuhteet</button>
       <button type="button" data-apps="colorlunch haptisynth shapeslide blindslide" aria-pressed="false">Haluan pelata</button>
     </div>
@@ -375,6 +380,11 @@
         <div class="row"><a class="head" href="/fi/glimmers-triggers/"><img class="icon" src="icons/glimmers-triggers.webp" alt="" width="56" height="56"><h3>Glimmers &amp; Triggers</h3></a><span class="tag">App Store</span></div>
         <p>Kaksi nappia: glimmer, kun rentoudut, trigger, kun jännityt. Päivien mittaan näet, mikä rauhoittaa ja mikä toistuu.</p>
         <a class="store-link" href="https://apps.apple.com/app/id6836828967">Lataa App Storesta →</a>
+      </article>
+      <article class="app">
+        <div class="row"><a class="head" href="/fi/polyvagaltracker/"><img class="icon" src="icons/polyvagaltracker.webp" alt="" width="56" height="56"><h3>Polyvagal Tracker</h3></a><span class="tag">App Store</span></div>
+        <p>Merkitse, kuinka turvassa ja kuinka aktivoitunut olet, näe tilasi kartalla ja saat siihen sopivat harjoitukset.</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6841164231">Lataa App Storesta →</a>
       </article>
       <article class="app">
         <div class="row"><a class="head" href="/fi/daily-inquiry/"><img class="icon" src="icons/daily-inquiry.webp" alt="" width="56" height="56"><h3>Daily Inquiry</h3></a><span class="tag">App Store</span></div>
@@ -593,7 +603,7 @@ const SUBSCRIBE_URL = 'https://script.google.com/macros/s/AKfycbwDNhQvIeNaigZbrI
 <script>
 /* Aloita tästä: napin appien kortit näytetään napin alla. Hyötylauseet: BEN (en, fi). */
 (function(){
-  var BEN={"affirmation-of-life": ["Start the day with a kinder, steadier voice inside.", "Aloita päivä lempeämmällä ja vakaammalla sisäisellä äänellä."], "blindslide": ["Games anyone can play – also without seeing the screen.", "Pelejä, joita voi pelata kuka tahansa – myös näkemättä näyttöä."], "bodybreath": ["Calm down, recharge or fall asleep in a few minutes.", "Rauhoitu, virkisty tai nukahda muutamassa minuutissa."], "colorlunch": ["A few minutes of quick, colorful play that clears your head.", "Muutama minuutti nopeaa ja värikästä peliä, joka tyhjentää pään."], "daily-inquiry": ["Get to know yourself a little better every day, in a few quiet minutes.", "Opi tuntemaan itsesi vähän paremmin joka päivä, muutamassa hiljaisessa minuutissa."], "facilitimer": ["Keep your workshop on schedule without glancing at the clock.", "Pidä työpaja aikataulussa ilman kellon vilkuilua."], "fairtimer": ["Help every voice in the group get its fair share of time.", "Auta ryhmää jakamaan puheaika reilusti."], "fidget-time": ["Give restless hands something to do, and your mind a moment to settle.", "Anna levottomille käsille tekemistä ja mielelle hetki asettua."], "friendist": ["Stay in touch with the people who matter, before too much time slips by.", "Pidä yhteyttä tärkeisiin ihmisiin, ennen kuin aikaa ehtii kulua liikaa."], "glimmers-triggers": ["See what calms you and what wears you down.", "Näe, mikä sinua rauhoittaa ja mikä kuormittaa."], "haptisynth": ["Play music right away, no musical skills needed.", "Soita heti, ilman soittotaitoa."], "shapeslide": ["A short game that sharpens your focus and helps you unwind.", "Lyhyt peli, joka terävöittää keskittymistä ja auttaa irrottautumaan."], "simple-hrv": ["See how well your body is recovering, day by day.", "Näe, miten kehosi palautuu päivästä toiseen."], "timepace": ["Keep your workshop, training or talk on time.", "Pidä työpaja, koulutus tai esitys aikataulussa."], "balance-of-life": ["See how your life is really going, and which small steps take you further.", "Näe, miten elämäsi oikeasti menee ja mitkä pienet askeleet vievät eteenpäin."]};
+  var BEN={"affirmation-of-life": ["Start the day with a kinder, steadier voice inside.", "Aloita päivä lempeämmällä ja vakaammalla sisäisellä äänellä."], "blindslide": ["Games anyone can play – also without seeing the screen.", "Pelejä, joita voi pelata kuka tahansa – myös näkemättä näyttöä."], "bodybreath": ["Calm down, recharge or fall asleep in a few minutes.", "Rauhoitu, virkisty tai nukahda muutamassa minuutissa."], "colorlunch": ["A few minutes of quick, colorful play that clears your head.", "Muutama minuutti nopeaa ja värikästä peliä, joka tyhjentää pään."], "daily-inquiry": ["Get to know yourself a little better every day, in a few quiet minutes.", "Opi tuntemaan itsesi vähän paremmin joka päivä, muutamassa hiljaisessa minuutissa."], "facilitimer": ["Keep your workshop on schedule without glancing at the clock.", "Pidä työpaja aikataulussa ilman kellon vilkuilua."], "fairtimer": ["Help every voice in the group get its fair share of time.", "Auta ryhmää jakamaan puheaika reilusti."], "fidget-time": ["Give restless hands something to do, and your mind a moment to settle.", "Anna levottomille käsille tekemistä ja mielelle hetki asettua."], "friendist": ["Stay in touch with the people who matter, before too much time slips by.", "Pidä yhteyttä tärkeisiin ihmisiin, ennen kuin aikaa ehtii kulua liikaa."], "polyvagaltracker": ["Notice the state your body is in, and what helps right now.", "Huomaa, missä tilassa kehosi on ja mikä auttaa juuri nyt."], "glimmers-triggers": ["See what calms you and what wears you down.", "Näe, mikä sinua rauhoittaa ja mikä kuormittaa."], "haptisynth": ["Play music right away, no musical skills needed.", "Soita heti, ilman soittotaitoa."], "shapeslide": ["A short game that sharpens your focus and helps you unwind.", "Lyhyt peli, joka terävöittää keskittymistä ja auttaa irrottautumaan."], "simple-hrv": ["See how well your body is recovering, day by day.", "Näe, miten kehosi palautuu päivästä toiseen."], "timepace": ["Keep your workshop, training or talk on time.", "Pidä työpaja, koulutus tai esitys aikataulussa."], "balance-of-life": ["See how your life is really going, and which small steps take you further.", "Näe, miten elämäsi oikeasti menee ja mitkä pienet askeleet vievät eteenpäin."]};
   document.querySelectorAll('.start').forEach(function(sec){
     var main=sec.closest('main'), fi=main.id==='fi', picks=sec.querySelector('.picks');
     var btns=sec.querySelectorAll('.needs button');

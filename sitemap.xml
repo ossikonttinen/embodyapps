@@ -150,6 +150,16 @@
   <url><loc>https://embodyapps.fi/glimmers-triggers/support/</loc></url>
   <url><loc>https://embodyapps.fi/daily-inquiry/privacy/</loc></url>
   <url><loc>https://embodyapps.fi/daily-inquiry/support/</loc></url>
+  <url><loc>https://embodyapps.fi/polyvagaltracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://embodyapps.fi/polyvagaltracker/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://embodyapps.fi/fi/polyvagaltracker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://embodyapps.fi/polyvagaltracker/"/>
+  </url>
+  <url><loc>https://embodyapps.fi/fi/polyvagaltracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://embodyapps.fi/polyvagaltracker/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://embodyapps.fi/fi/polyvagaltracker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://embodyapps.fi/polyvagaltracker/"/>
+  </url>
   <url><loc>https://embodyapps.fi/polyvagaltracker/privacy/</loc></url>
   <url><loc>https://embodyapps.fi/polyvagaltracker/support/</loc></url>
   <url><loc>https://embodyapps.fi/testaajat/</loc></url>

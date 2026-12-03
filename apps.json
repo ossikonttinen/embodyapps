@@ -143,6 +143,22 @@
    ]
   },
   {
+   "id": "polyvagaltracker",
+   "name": "Polyvagal Tracker",
+   "appStoreId": "6841164231",
+   "group": "hyvinvointi",
+   "released": true,
+   "icon": "https://embodyapps.fi/icons/polyvagaltracker.webp",
+   "tagline": {
+    "fi": "Hermoston tilan kartta",
+    "en": "Map your nervous system state"
+   },
+   "promotes": [
+    "triggersglimmers",
+    "bodybreath"
+   ]
+  },
+  {
    "id": "shapeslide",
    "name": "Shapeslide",
    "appStoreId": "6834024238",
