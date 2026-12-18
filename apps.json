@@ -22,7 +22,7 @@
    "name": "Timepace",
    "appStoreId": "6834112629",
    "group": "fasilitointi",
-   "released": false,
+   "released": true,
    "icon": "https://embodyapps.fi/icons/timepace.webp",
    "tagline": {
     "fi": "Työpajan suunnittelu ja ajoitus",
